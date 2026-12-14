@@ -56,21 +56,6 @@ I enjoy solving engineering problems at the intersection of AI, machine learning
 
 ---
 
-## Open Source Contributions
-
-### ML4SCI — DeepLense AI Scientist
-
-Working on improving the reliability of scientific AI agent workflows.
-
-- Investigating simulation execution reliability and duplicate tool-call execution.
-- Working on idempotent retry handling and preserving completed tool-call state.
-- Exploring concurrency and approval workflow edge cases.
-- Writing regression tests to prevent recurring failures.
-
-**Focus:** Python · Agent Workflows · Reliability · Testing · Scientific ML
-
----
-
 ## Achievements
 
 - 🏆 **HCLTech Hackathon:** Secured 2nd place.
