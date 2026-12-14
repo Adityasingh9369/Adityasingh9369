@@ -2,14 +2,13 @@
 
 **AI/ML Engineer | Agentic AI | LLMs | Generative AI | Open Source**
 
-B.Tech Bioengineering @ **IIT Mandi** | Building reliable AI systems, multi-agent applications, and end-to-end ML pipelines.
+Building reliable AI systems, multi-agent applications, and end-to-end ML pipelines.
 
 I enjoy solving engineering problems at the intersection of AI, machine learning, information retrieval, and intelligent agents.
 
 - 🔭 Building multi-agent systems and LLM-powered applications.
 - 🌱 Exploring agent reliability, RAG evaluation, scientific ML, and ML systems.
-- 🧑‍💻 Contributing to open-source AI/ML projects, including ML4SCI.
-- 🎯 Preparing for Google Summer of Code 2027.
+- 🧑‍💻 Contributing to open-source AI/ML projects.
 
 ---
 
@@ -81,30 +80,10 @@ Working on improving the reliability of scientific AI agent workflows.
 
 ---
 
-## Education
-
-**Indian Institute of Technology Mandi**
-
-B.Tech in Bioengineering | 2024 – 2028
-
-GPA: 7.54/10.0
-
-Relevant Coursework: Machine Learning, Deep Learning, Artificial Intelligence, Linear Algebra, Probability and Statistics, Computing and Data Science.
-
----
-
-## Beyond Coding
-
-- Core Member, Entrepreneurship Cell (E-Cell), IIT Mandi (2025–2026).
-- Member, National Sports Organisation — Cricket, IIT Mandi (2024–2025).
-
----
-
 ## Connect With Me
 
 - 📧 Email: [itsaditya9369@gmail.com](mailto:itsaditya9369@gmail.com)
 - 💻 GitHub: [AdityaSingh9369](https://github.com/Adityasingh9369)
-- 💼 LinkedIn: Add your LinkedIn profile URL
 
 ---
 
