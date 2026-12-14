@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Aditya Singh 👋
 
-<!--
-**Adityasingh9369/Adityasingh9369** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI/ML Engineer | Generative AI | LLMs | Agentic AI | Open Source Contributor
 
-Here are some ideas to get you started:
+I'm passionate about building intelligent systems and contributing to open-source projects in Artificial Intelligence and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on AI/ML and Agentic AI projects.
+- 🌱 Exploring LLMs, RAG, AI Agents, and ML system design.
+- 🧑‍💻 Contributing to open-source AI/ML projects.
+- 🎯 Preparing for Google Summer of Code 2027.
+- 💡 Interested in building reliable, scalable AI systems.
+
+### 🛠️ Technical Skills
+
+**Languages:** Python, C++, SQL
+
+**AI/ML:** Machine Learning, Deep Learning, PyTorch
+
+**Generative AI:** LLMs, RAG, Agentic AI
+
+**Tools:** Git, GitHub, Linux, Docker
+
+### 🌍 Open Source Contributions
+
+- **ML4SCI / DeepLense-AI-Scientist**
+
+  - Working on simulation reliability and agent workflow improvements.
+  - Focused on idempotency, retry handling, and regression testing.
+
+- **Other AI/ML projects**
+
+  - Exploring meaningful contributions to scientific ML and hardware-aware machine learning.
+
+### 🚀 Featured Projects
+
+Coming soon — showcasing projects focused on AI agents, LLM applications, and machine learning.
+
+### 📊 GitHub Statistics
+
+
+
+### 📫 Connect With Me
+
+- GitHub: [https://github.com/Adityasingh9369](https://github.com/Adityasingh9369)
+- LinkedIn: [Your LinkedIn URL]
+- Email: [Your professional email]
